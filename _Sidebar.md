@@ -1,4 +1,4 @@
-[**.eldat**](Home)
+[**.eldat**](.eldat)
 
 User Guide
 - [[Module]]
