@@ -1,3 +1,6 @@
+# .eldat
+.eldat ist der nationale Datenstandard für die Kommunikation zwischen den Partnern der Holzbereitstellungskette.
+
 ## FORMAT
 .eldat is based on the independent data-interchange language JSON.
 More about [JSON and list of libraries](http://www.json.org/).
