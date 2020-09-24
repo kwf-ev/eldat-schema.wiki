@@ -14,4 +14,4 @@ More about json files: RFC 4627
 ## VALIDATION
 The KWF provides a JSON schema for validating files you created or imported.
 
-Find JSON schema library for validation here.
+Find [JSON schema](https://json-schema.org/) library for validation here.
